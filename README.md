@@ -1,6 +1,8 @@
-<img src="images/banner.jpg" alt="Om Wagh, full stack developer and team leader" width="100%">
+<a href="https://waghom730-rgb.github.io"><img src="images/banner.jpg" alt="Om Wagh, full stack developer and team leader" width="100%"></a>
 
 I build software that people use at work: sales, HR, billing, clinics and salons. I lead a team of 15 in Nashik, India, and I still write code with them.
+
+**[Visit my portfolio](https://waghom730-rgb.github.io)**: walk down a 3D street where every shop is a product I have worked on.
 
 ## Play something I made
 
